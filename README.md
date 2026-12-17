@@ -49,7 +49,7 @@ This project demonstrates data preprocessing, model training, evaluation, and de
 
 ## 📈 Model Evaluation
 
-* **R² Score**: 0.937379181346118
+* **R² Score**: 0.940293869774663
 * **RMSE**: 203581.03933527652
 
 👉 The model performs well in predicting car prices with reasonable accuracy.
